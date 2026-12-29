@@ -4,7 +4,9 @@
 
 <h2>Same resume. Same questions. Same forms.<br>Let's end the loop.</h2>
 
-Applivo finds internships that fit you, writes the answers from your real experience, and fills in the applications in your own Chrome.
+<b>Auto-apply to internships. Answers written 25x faster. No AI slop.</b>
+
+Applivo finds internships that fit you, writes the answers from your real projects, and fills in the applications in your own Chrome.
 
 <a href="https://applivo.in"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://applivo.in/docs/"><b>Docs</b></a> &nbsp;·&nbsp; <a href="https://applivo.in/pricing/"><b>Pricing</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@Applivoin"><b>Videos</b></a>
 
@@ -33,6 +35,21 @@ The tenth application asks what the first one did. So the good answers get short
 | **Forms** | Type every field | Filled in for you |
 | **Keeping track** | A forgotten spreadsheet | One board for everything |
 
+## 25x faster answers. Zero AI slop.
+
+Everyone can spot an AI answer: *"I am passionate about leveraging my skills in your dynamic team."* Applivo doesn't write like that.
+
+> **Why should you be hired for this role?**
+>
+> I enjoy turning designs into clean, fast pages. In my final year I built two React apps from scratch, one of them used by 200 students at my college, so I know how to take feedback and ship.
+
+- **It knows your work.** Answers use your projects, skills and experience, and pick the project that fits each job.
+- **It reads the job.** Each answer connects what you built to what the role needs.
+- **It sounds like a person.** Plain sentences in first person. Words like "passionate", "leverage" and "dynamic" are ruled out.
+- **It doesn't make things up.** No invented numbers, tools or stories. If only you know the answer, Applivo leaves it to you.
+
+<sub>25x compares writing the answers only: a 9-question form took about 5 seconds at the slower end, against about 130 seconds of typing. The example is from the demo above, with a made-up applicant.</sub>
+
 ## How it works
 
 1. **Upload your resume.** Applivo reads your skills, projects and experience.
@@ -42,7 +59,6 @@ The tenth application asks what the first one did. So the good answers get short
 
 ## You stay in control
 
-- **Your real experience.** Answers are written from what is in your resume and profile.
 - **Your browser.** Applications are filled in inside your own Chrome.
 - **Your choice.** Review every application, or turn on automatic submitting. Pause at any time.
 - **Employers' rules count.** Where an employer says no AI answers, Applivo doesn't write them.
@@ -89,7 +105,7 @@ The <a href="https://github.com/Applivo-Agent/Applivo-Web">website</a> is public
 
 **[See Applivo at applivo.in →](https://applivo.in)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat-square)](https://www.linkedin.com/company/applivo-agent/) [![Instagram](https://img.shields.io/badge/Instagram-000?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/applivo.in/) [![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://x.com/applivo_agent) [![YouTube](https://img.shields.io/badge/YouTube-000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Applivoin)
+<a href="https://www.linkedin.com/company/applivo-agent/" title="LinkedIn"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/linkedin-light.svg"><img src="assets/social/linkedin-dark.svg" width="22" height="22" alt="Applivo on LinkedIn"></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.instagram.com/applivo.in/" title="Instagram"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/instagram-light.svg"><img src="assets/social/instagram-dark.svg" width="22" height="22" alt="Applivo on Instagram"></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://x.com/applivo_agent" title="X"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/x-light.svg"><img src="assets/social/x-dark.svg" width="22" height="22" alt="Applivo on X"></picture></a> &nbsp;&nbsp;&nbsp; <a href="https://www.youtube.com/@Applivoin" title="YouTube"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/youtube-light.svg"><img src="assets/social/youtube-dark.svg" width="22" height="22" alt="Applivo on YouTube"></picture></a>
 
 <sub>Questions or feedback? <a href="mailto:applivoagent@gmail.com">applivoagent@gmail.com</a></sub>
 
